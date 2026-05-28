@@ -1,0 +1,69 @@
+thorv-trader/
+├── README.md
+├── .env.example
+├── .gitignore
+├── next.config.js
+├── package.json
+├── postcss.config.js
+├── tailwind.config.ts
+├── tsconfig.json
+├── components.json
+├── supabase/
+│   └── schema.sql
+├── public/
+│   └── favicon.ico
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── globals.css
+│   ├── providers.tsx
+│   ├── middleware.ts
+│   ├── (auth)/
+│   │   ├── login/page.tsx
+│   │   └── register/page.tsx
+│   ├── calendar/page.tsx
+│   ├── news/page.tsx
+│   ├── marketplace/
+│   │   ├── page.tsx
+│   │   ├── upload/page.tsx
+│   │   └── product/[id]/page.tsx
+│   ├── admin/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── products/page.tsx
+│   │   ├── orders/page.tsx
+│   │   └── affiliates/page.tsx
+│   └── api/
+│       ├── auth/[...nextauth]/route.ts
+│       ├── calendar/route.ts
+│       ├── news/route.ts
+│       ├── stripe-webhook/route.ts
+│       ├── paypal-webhook/route.ts
+│       ├── upload/route.ts
+│       ├── products/route.ts
+│       ├── orders/route.ts
+│       └── affiliates/route.ts
+├── lib/
+│   ├── supabase.ts
+│   ├── supabase-admin.ts
+│   ├── auth.ts
+│   ├── stripe.ts
+│   ├── paypal.ts
+│   └── utils.ts
+└── components/
+    ├── Navbar.tsx
+    ├── Footer.tsx
+    ├── CalendarView.tsx
+    ├── NewsFeed.tsx
+    ├── ProductCard.tsx
+    ├── BrokerCard.tsx
+    ├── PaymentButton.tsx
+    ├── AdminSidebar.tsx
+    └── ui/ (shadcn)
+        ├── button.tsx
+        ├── card.tsx
+        ├── input.tsx
+        ├── table.tsx
+        ├── badge.tsx
+        ├── dialog.tsx
+        └── ... (outros necessários)
